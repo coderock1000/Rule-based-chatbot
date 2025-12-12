@@ -9,6 +9,7 @@ destinations = {
     "cities": ["Tokyo", "Paris", "New York"]
 }
 def normalize_input(text):
+    
     return re.sub(r"\s+","", text.strip().lower())
 
 def recommend():
